@@ -1,0 +1,40 @@
+/* Base tweaks (optional) */
+html, body { scroll-behavior: smooth; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+
+/* === Navbar look === */
+.navbar.rounded-pill { border-radius: 2rem !important; }
+.navbar { box-shadow: 0 12px 30px rgba(0,0,0,0.06) !important; }
+.nav-link { font-weight: 500; }
+
+/* Hero helpers (optional) */
+.hero h1, .hero h2 { letter-spacing: .3px; }
+/* About Us (Team) */
+.team-card { transition: transform .25s ease, box-shadow .25s ease; }
+.team-card:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(0,0,0,.12)!important; }
+.team-card .card-title { font-weight: 700; }
+
+.team-photo {
+  width: 100%; height: 300px; object-fit: cover;
+  display: block;
+}
+
+/* nicer subtle badges on members (Bootstrap 5.3 uses *-subtle) */
+.bg-primary-subtle { background-color: rgba(13,110,253,.12)!important; }
+.border-primary-subtle { border-color: rgba(13,110,253,.25)!important; }
+
+
+/* Smooth in-page scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Keep anchor target visible below the sticky navbar */
+section[id] {
+  scroll-margin-top: 100px; /* adjust if your navbar height changes */
+}
+
+/* Make the split caret sit tightly next to the text */
+.dropdown-toggle-split::after {
+  margin-left: .2rem;
+}
